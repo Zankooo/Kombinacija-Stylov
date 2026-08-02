@@ -1,0 +1,1513 @@
+{
+  "wardrobe": [
+    {
+      "id": "tshirt-01",
+      "name": "T-shirt 1",
+      "type": "tshirt",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/home-tshirt-01.png"
+    },
+  
+
+    {
+      "id": "home-shorts-01",
+      "name": "Home Shorts 1",
+      "type": "shorts",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/home-shorts-01.png"
+    },
+    {
+      "id": "sweatpants",
+      "name": "Sweatpants",
+      "type": "sweatpants",
+      "color": "neutral",
+      "occasions": [
+        "home"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-sweatpants.png"
+    },
+    {
+      "id": "sweatpants-02",
+      "name": "Sweatpants 2",
+      "type": "sweatpants",
+      "color": "neutral",
+      "occasions": [
+        "home"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-sweatpants-02.png"
+    },
+    {
+      "id": "sweatpants-03",
+      "name": "Sweatpants 3",
+      "type": "sweatpants",
+      "color": "neutral",
+      "occasions": [
+        "home"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-sweatpants-03.png"
+    },
+    {
+      "id": "sweatpants-04",
+      "name": "Sweatpants 4",
+      "type": "sweatpants",
+      "color": "neutral",
+      "occasions": [
+        "home"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-sweatpants-03.png"
+    },
+
+
+
+    {
+      "id": "hoodie-01",
+      "name": "Hoodie 1",
+      "type": "hoodie",
+      "color": "neutral",
+      "occasions": [
+        "home","casual"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-hoodie-01.png"
+    },
+    {
+      "id": "hoodie-02",
+      "name": "Hoodie 2",
+      "type": "hoodie",
+      "color": "neutral",
+      "occasions": [
+        "home","casual"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/home-hoodie-02.png"
+    },
+    
+    
+    {
+      "id": "casual-polo-01",
+      "name": "Casual Polo 1",
+      "type": "polo",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-polo-01.png"
+    },
+    {
+      "id": "casual-polo-02",
+      "name": "Casual Polo 2",
+      "type": "polo",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-polo-02.png"
+    },
+    {
+      "id": "casual-polo-03",
+      "name": "Casual Polo 3",
+      "type": "polo",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-polo-03.png"
+    },
+    {
+      "id": "casual-polo-04",
+      "name": "Casual Polo 4",
+      "type": "polo",
+      "color": "neutral",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-polo-04.png"
+    },
+    
+    {
+      "id": "casual-light-jeans-01",
+      "name": "Light Jeans",
+      "type": "jeans",
+      "color": "lightBlue",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-light-jeans-01.png"
+    },
+    {
+      "id": "casual-light-jeans-02",
+      "name": "Blue Jeans",
+      "type": "jeans",
+      "color": "Blue",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/casual-jeans-02.png"
+    },
+
+
+    {
+      "id": "casual-white-sneakers-01",
+      "name": "White Sneakers",
+      "type": "sneakers",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/casual-white-sneakers-01.png"
+    },
+
+
+
+    
+    {
+      "id": "casual-jeans-01",
+      "name": "Casual Jeans 1",
+      "type": "jeans",
+      "color": "blue",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-jeans-01.png"
+    },
+    {
+      "id": "casual-jeans-02",
+      "name": "Casual Jeans 2",
+      "type": "jeans",
+      "color": "blue",
+      "occasions": [
+        "casual"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-jeans-02.png"
+    },
+
+
+
+
+    {
+      "id": "casual-chinos-01",
+      "name": "Casual Chinos 1",
+      "type": "chinos",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-chinos-01.png"
+    },
+    {
+      "id": "casual-chinos-02",
+      "name": "Casual Chinos 2",
+      "type": "chinos",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-chinos-02.png"
+    },
+    {
+      "id": "casual-chinos-03",
+      "name": "Casual Chinos 3",
+      "type": "chinos",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-chinos-03.png"
+    },
+
+
+
+
+
+    {
+      "id": "casual-sweater-01",
+      "name": "Casual Sweater 1",
+      "type": "sweater",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-sweater-01.png"
+    },
+    {
+      "id": "casual-sweater-02",
+      "name": "Casual Sweater 2",
+      "type": "sweater",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-sweater-02.png"
+    },
+    {
+      "id": "casual-sweater-03",
+      "name": "Casual Sweater 3",
+      "type": "sweater",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-sweater-02.png"
+    },
+    {
+      "id": "casual-sweater-2",
+      "name": "Casual Sweater 2",
+      "type": "sweater",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/casual-sweater-02.png"
+    },
+
+
+
+
+    {
+      "id": "elegant-shirt-white-01",
+      "name": "First White Shirt",
+      "type": "shirt",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-shirt-white-01.png"
+    },
+    {
+      "id": "elegant-shirt-white-02",
+      "name": "Second White Shirt",
+      "type": "shirt",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-shirt-white-02.png"
+    },
+    {
+      "id": "elegant-shirt-light-blue-stripe-01",
+      "name": "Light Blue Stripe Shirt",
+      "type": "shirt",
+      "color": "lightBlue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-shirt-light-blue-stripe-01.png"
+    },
+    {
+      "id": "elegant-shirt-light-blue-thin-stripe-01",
+      "name": "Light Blue Thin Stripe Shirt",
+      "type": "shirt",
+      "color": "lightBlue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-shirt-light-blue-thin-stripe-01.png"
+    },
+    {
+      "id": "elegant-shirt-olive-01",
+      "name": "Olive Shirt",
+      "type": "shirt",
+      "color": "olive",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-shirt-olive-01.png"
+    },
+    {
+      "id": "elegant-polo-white-01",
+      "name": "First White Polo",
+      "type": "polo",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-white-01.png"
+    },
+    {
+      "id": "elegant-polo-white-02",
+      "name": "Second White Polo",
+      "type": "polo",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-white-02.png"
+    },
+    {
+      "id": "elegant-polo-navy-01",
+      "name": "Navy Polo",
+      "type": "polo",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-navy-01.png"
+    },
+    {
+      "id": "elegant-polo-beige-01",
+      "name": "Beige Polo",
+      "type": "polo",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-beige-01.png"
+    },
+    {
+      "id": "elegant-polo-olive-01",
+      "name": "Olive Polo",
+      "type": "polo",
+      "color": "olive",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-olive-01.png"
+    },
+    {
+      "id": "elegant-polo-light-blue-01",
+      "name": "Light Blue Polo",
+      "type": "polo",
+      "color": "lightBlue",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/elegant-polo-light-blue-01.png"
+    },
+    {
+      "id": "blazer-navy-hopsack-01",
+      "name": "Navy Hopsack Blazer",
+      "type": "blazer",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/blazer-navy-hopsack-01.png"
+    },
+    {
+      "id": "blazer-beige-linen-01",
+      "name": "Beige Linen Blazer",
+      "type": "blazer",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/blazer-beige-linen-01.png"
+    },
+    {
+      "id": "blazer-tobacco-01",
+      "name": "Tobacco Blazer",
+      "type": "blazer",
+      "color": "tobacco",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/blazer-tobacco-01.png"
+    },
+    {
+      "id": "blazer-light-grey-fresco-01",
+      "name": "Light Grey Fresco Blazer",
+      "type": "blazer",
+      "color": "lightGrey",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/blazer-light-grey-fresco-01.png"
+    },
+    {
+      "id": "waistcoat-beige-linen-01",
+      "name": "Beige Linen Waistcoat",
+      "type": "waistcoat",
+      "color": "beige",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/waistcoat-beige-linen-01.png"
+    },
+    {
+      "id": "waistcoat-tobacco-linen-01",
+      "name": "Tobacco Linen Waistcoat",
+      "type": "waistcoat",
+      "color": "tobacco",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/waistcoat-tobacco-linen-01.png"
+    },
+    {
+      "id": "dress-trousers-cream-01",
+      "name": "Cream Dress Trousers",
+      "type": "dressTrousers",
+      "color": "cream",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/dress-trousers-cream-01.png"
+    },
+    {
+      "id": "dress-trousers-beige-01",
+      "name": "Beige Dress Trousers",
+      "type": "dressTrousers",
+      "color": "beige",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/dress-trousers-beige-01.png"
+    },
+    {
+      "id": "dress-trousers-stone-01",
+      "name": "Stone Dress Trousers",
+      "type": "dressTrousers",
+      "color": "stone",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/dress-trousers-stone-01.png"
+    },
+    {
+      "id": "dress-trousers-light-grey-fresco-01",
+      "name": "Light Grey Fresco Dress Trousers",
+      "type": "dressTrousers",
+      "color": "lightGrey",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/dress-trousers-light-grey-fresco-01.png"
+    },
+    {
+      "id": "dress-trousers-navy-tropical-wool-01",
+      "name": "Navy Tropical Wool Dress Trousers",
+      "type": "dressTrousers",
+      "color": "navy",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/dress-trousers-navy-tropical-wool-01.png"
+    },
+    {
+      "id": "chinos-beige-01",
+      "name": "Beige Chinos",
+      "type": "chinos",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-beige-01.png"
+    },
+    {
+      "id": "chinos-stone-01",
+      "name": "Stone Chinos",
+      "type": "chinos",
+      "color": "stone",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-stone-01.png"
+    },
+    {
+      "id": "chinos-olive-01",
+      "name": "Olive Chinos",
+      "type": "chinos",
+      "color": "olive",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-olive-01.png"
+    },
+    {
+      "id": "chinos-navy-01",
+      "name": "First Navy Chinos",
+      "type": "chinos",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-navy-01.png"
+    },
+    {
+      "id": "chinos-navy-02",
+      "name": "Second Navy Chinos",
+      "type": "chinos",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-navy-02.png"
+    },
+    {
+      "id": "chinos-light-grey-01",
+      "name": "Light Grey Chinos",
+      "type": "chinos",
+      "color": "lightGrey",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/chinos-light-grey-01.png"
+    },
+    {
+      "id": "jeans-light-blue-01",
+      "name": "Light Blue Jeans",
+      "type": "jeans",
+      "color": "lightBlue",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/jeans-light-blue-01.png"
+    },
+    {
+      "id": "jeans-medium-blue-01",
+      "name": "Medium Blue Jeans",
+      "type": "jeans",
+      "color": "mediumBlue",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/jeans-medium-blue-01.png"
+    },
+    {
+      "id": "shoes-dark-blue-canvas-01",
+      "name": "Dark Blue Canvas Shoes",
+      "type": "canvasShoes",
+      "color": "darkBlue",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/shoes-dark-blue-canvas-01.png"
+    },
+    {
+      "id": "sneakers-stan-smith-white-01",
+      "name": "Stan Smith White",
+      "type": "sneakers",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/sneakers-stan-smith-white-01.png"
+    },
+    {
+      "id": "sneakers-all-stars-white-leather-01",
+      "name": "All Stars White Leather",
+      "type": "sneakers",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/sneakers-all-stars-white-leather-01.png"
+    },
+    {
+      "id": "coat-navy-wool-01",
+      "name": "Navy Wool Coat",
+      "type": "coat",
+      "color": "navy",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/coat-navy-wool-01.png"
+    },
+    {
+      "id": "coat-camel-wool-01",
+      "name": "Camel Wool Coat",
+      "type": "coat",
+      "color": "camel",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/coat-camel-wool-01.png"
+    },
+    {
+      "id": "coat-peacoat-01",
+      "name": "Peacoat",
+      "type": "peacoat",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/coat-peacoat-01.png"
+    },
+    {
+      "id": "coat-trench-01",
+      "name": "Trench Coat",
+      "type": "trenchCoat",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/coat-trench-01.png"
+    },
+    {
+      "id": "gloves-leather-01",
+      "name": "Leather Gloves",
+      "type": "gloves",
+      "color": "brown",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/gloves-leather-01.png"
+    },
+    {
+      "id": "shoes-brown-derby-01",
+      "name": "Brown Derby",
+      "type": "derby",
+      "color": "brown",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/shoes-brown-derby-01.png"
+    },
+    {
+      "id": "boots-chelsea-01",
+      "name": "Chelsea Boots",
+      "type": "chelseaBoots",
+      "color": "brown",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/boots-chelsea-01.png"
+    },
+    {
+      "id": "boots-brown-01",
+      "name": "Brown Boots",
+      "type": "boots",
+      "color": "brown",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/boots-brown-01.png"
+    },
+    {
+      "id": "suit-navy-01",
+      "name": "Navy Suit",
+      "type": "suit",
+      "color": "navy",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/suit-navy-01.png"
+    },
+    {
+      "id": "suit-mid-grey-01",
+      "name": "Mid Grey Suit",
+      "type": "suit",
+      "color": "midGrey",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/suit-mid-grey-01.png"
+    },
+    {
+      "id": "suit-charcoal-01",
+      "name": "Charcoal Suit",
+      "type": "suit",
+      "color": "charcoal",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/suit-charcoal-01.png"
+    },
+    {
+      "id": "suit-light-grey-01",
+      "name": "Light Grey Suit",
+      "type": "suit",
+      "color": "lightGrey",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/suit-light-grey-01.png"
+    },
+    {
+      "id": "business-shirt-white-poplin-01",
+      "name": "White Poplin Shirt 1",
+      "type": "shirt",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/business-shirt-white-poplin-01.png"
+    },
+    {
+      "id": "business-shirt-white-poplin-02",
+      "name": "White Poplin Shirt 2",
+      "type": "shirt",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/business-shirt-white-poplin-02.png"
+    },
+    {
+      "id": "business-shirt-light-blue-poplin-01",
+      "name": "Light Blue Poplin Shirt 1",
+      "type": "shirt",
+      "color": "lightBlue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/business-shirt-light-blue-poplin-01.png"
+    },
+    {
+      "id": "business-shirt-light-blue-poplin-02",
+      "name": "Light Blue Poplin Shirt 2",
+      "type": "shirt",
+      "color": "lightBlue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/business-shirt-light-blue-poplin-02.png"
+    },
+    {
+      "id": "business-shirt-blue-stripe-01",
+      "name": "Blue Stripe Shirt",
+      "type": "shirt",
+      "color": "blue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/business-shirt-blue-stripe-01.png"
+    },
+    {
+      "id": "tie-navy-grenadine-01",
+      "name": "Navy Grenadine Tie",
+      "type": "tie",
+      "color": "navy",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/tie-navy-grenadine-01.png"
+    },
+    {
+      "id": "tie-burgundy-grenadine-01",
+      "name": "Burgundy Grenadine Tie",
+      "type": "tie",
+      "color": "burgundy",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/tie-burgundy-grenadine-01.png"
+    },
+    {
+      "id": "tie-brown-silk-01",
+      "name": "Brown Silk Tie",
+      "type": "tie",
+      "color": "brown",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/tie-brown-silk-01.png"
+    },
+    {
+      "id": "tie-navy-knit-01",
+      "name": "Navy Knit Tie",
+      "type": "tie",
+      "color": "navy",
+      "occasions": [
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/tie-navy-knit-01.png"
+    },
+    {
+      "id": "pocket-square-white-linen-01",
+      "name": "White Linen Pocket Square",
+      "type": "pocketSquare",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-white-linen-01.png"
+    },
+    {
+      "id": "pocket-square-white-cotton-01",
+      "name": "White Cotton Pocket Square",
+      "type": "pocketSquare",
+      "color": "white",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-white-cotton-01.png"
+    },
+    {
+      "id": "pocket-square-light-blue-01",
+      "name": "Light Blue Pocket Square",
+      "type": "pocketSquare",
+      "color": "lightBlue",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-light-blue-01.png"
+    },
+    {
+      "id": "pocket-square-navy-01",
+      "name": "Navy Pocket Square",
+      "type": "pocketSquare",
+      "color": "navy",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-navy-01.png"
+    },
+    {
+      "id": "pocket-square-brown-01",
+      "name": "Brown Pocket Square",
+      "type": "pocketSquare",
+      "color": "brown",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-brown-01.png"
+    },
+    {
+      "id": "pocket-square-olive-01",
+      "name": "Olive Pocket Square",
+      "type": "pocketSquare",
+      "color": "olive",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-olive-01.png"
+    },
+    {
+      "id": "pocket-square-burgundy-01",
+      "name": "Burgundy Pocket Square",
+      "type": "pocketSquare",
+      "color": "burgundy",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/pocket-square-burgundy-01.png"
+    },
+    {
+      "id": "shoes-black-oxford-01",
+      "name": "Black Oxford",
+      "type": "oxford",
+      "color": "black",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/shoes-black-oxford-01.png"
+    },
+    {
+      "id": "shoes-dark-brown-oxford-01",
+      "name": "Dark Brown Oxford",
+      "type": "oxford",
+      "color": "darkBrown",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/shoes-dark-brown-oxford-01.png"
+    },
+    {
+      "id": "shoes-dark-brown-derby-01",
+      "name": "Dark Brown Derby",
+      "type": "derby",
+      "color": "darkBrown",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/shoes-dark-brown-derby-01.png"
+    },
+    {
+      "id": "belt-black-leather-01",
+      "name": "Black Leather Belt",
+      "type": "belt",
+      "color": "black",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/belt-black-leather-01.png"
+    },
+    {
+      "id": "belt-dark-brown-leather-01",
+      "name": "Dark Brown Leather Belt",
+      "type": "belt",
+      "color": "darkBrown",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/belt-dark-brown-leather-01.png"
+    },
+    {
+      "id": "belt-medium-brown-leather-01",
+      "name": "Medium Brown Leather Belt",
+      "type": "belt",
+      "color": "mediumBrown",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/belt-medium-brown-leather-01.png"
+    },
+    {
+      "id": "belt-brown-suede-01",
+      "name": "Brown Suede Belt",
+      "type": "belt",
+      "color": "brown",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/belt-brown-suede-01.png"
+    },
+    {
+      "id": "belt-beige-woven-01",
+      "name": "Beige Woven Belt",
+      "type": "belt",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/belt-beige-woven-01.png"
+    },
+    {
+      "id": "watch-dress-01",
+      "name": "Dress Watch",
+      "type": "watch",
+      "color": "metallic",
+      "occasions": [
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/watch-dress-01.png"
+    },
+    {
+      "id": "watch-everyday-01",
+      "name": "Everyday Watch",
+      "type": "watch",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/watch-everyday-01.png"
+    },
+    {
+      "id": "watch-sports-01",
+      "name": "Sports Watch",
+      "type": "watch",
+      "color": "neutral",
+      "occasions": [
+        "sport",
+        "casual"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/watch-sports-01.png"
+    },
+    {
+      "id": "sunglasses-black-01",
+      "name": "Black Sunglasses",
+      "type": "sunglasses",
+      "color": "black",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/sunglasses-black-01.png"
+    },
+    {
+      "id": "sunglasses-havana-tortoise-01",
+      "name": "Havana / Tortoise Sunglasses",
+      "type": "sunglasses",
+      "color": "tortoise",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/sunglasses-havana-tortoise-01.png"
+    },
+    {
+      "id": "bandana-white-01",
+      "name": "White Bandana",
+      "type": "bandana",
+      "color": "white",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/bandana-white-01.png"
+    },
+    {
+      "id": "bandana-navy-01",
+      "name": "Navy Bandana",
+      "type": "bandana",
+      "color": "navy",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/bandana-navy-01.png"
+    },
+    {
+      "id": "bandana-olive-01",
+      "name": "Olive Bandana",
+      "type": "bandana",
+      "color": "olive",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/bandana-olive-01.png"
+    },
+    {
+      "id": "bandana-brown-01",
+      "name": "Brown Bandana",
+      "type": "bandana",
+      "color": "brown",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "allSeason"
+      ],
+      "image": "/images/bandana-brown-01.png"
+    },
+    {
+      "id": "scarf-lightweight-linen-01",
+      "name": "Lightweight Linen Scarf",
+      "type": "scarf",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/scarf-lightweight-linen-01.png"
+    },
+    {
+      "id": "scarf-wool-01",
+      "name": "Wool Scarf",
+      "type": "scarf",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant",
+        "business"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/scarf-wool-01.png"
+    },
+    {
+      "id": "hat-panama-01",
+      "name": "Panama Hat",
+      "type": "hat",
+      "color": "beige",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "image": "/images/hat-panama-01.png"
+    },
+    {
+      "id": "hat-wool-cap-01",
+      "name": "Wool Cap",
+      "type": "hat",
+      "color": "neutral",
+      "occasions": [
+        "casual",
+        "elegant"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "image": "/images/hat-wool-cap-01.png"
+    }
+  ]
+}
