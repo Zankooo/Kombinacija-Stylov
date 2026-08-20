@@ -1173,3 +1173,8 @@ Algoritem:
 5. poišči kose, ki pokrivajo več kategorij
 6. dodaj specifične kose za manjkajoče potrebe
 7. iz teh kosov sestavi čim več uporabnih outfitov
+
+
+## andro chat 
+1- poberes paramatre od posameznika -> ai -> json garderoba (izdelava garderobe)
+2- prompt -> ai -> outfiti (izdelava outfita za ta dan)
